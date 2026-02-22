@@ -1,0 +1,20 @@
+# Web UI
+streamlit>=1.32.0
+
+# Core LangChain
+langchain>=0.2.0
+langchain-core>=0.2.0
+langchain-community>=0.2.0
+
+# Integrations
+langchain-huggingface>=0.0.3
+langchain-ollama>=0.1.0
+
+# Embeddings
+sentence-transformers>=2.6.0
+
+# Vector Store
+faiss-cpu>=1.7.4
+
+# Environment variables
+python-dotenv>=1.0.0
